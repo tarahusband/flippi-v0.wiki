@@ -13,6 +13,7 @@
 **🔧 Internal Docs**
 - [[Admin Dashboard]]
 - [[Working-with-Claude]]
+- [[Cursor-Setup]]
 - [[PlayClone]]
 - [[Ralph]]
 - [[Feedback Viewer]]
