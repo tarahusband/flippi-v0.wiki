@@ -21,11 +21,14 @@ This wiki is split into **Customer Help** (what users see) and **Internal Docs**
 - [[Metrics & Reporting]]
 - [[UX Patterns (Buttons)]]
 - [[Tech Stack]]
+- [[Growth-Platform]]
 
 ## 🚀 Development & Environments
 - [[Deployment-Guide]]
 - [[Development-Workflow]]
 - [[Coding-Practices]]
+- [[Git-Workflow-Rules]]
+- [[Small-Chunk-Workflow]]
 - [[Architecture]]
 - [[API-Documentation]]
 
@@ -37,6 +40,8 @@ This wiki is split into **Customer Help** (what users see) and **Internal Docs**
 ## 🔍 Troubleshooting
 - [[Troubleshooting]]
 - [[Common-Issues]]
+- [[SSL-Nginx-Issues]]
+- [[PM2-Process-Management]]
 - [[Blue-Environment-Setup]]
 
 ---

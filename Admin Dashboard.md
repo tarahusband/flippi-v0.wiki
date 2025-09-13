@@ -4,12 +4,9 @@
 
 ### Who Has Admin Access
 
-Admin access is restricted to specific email addresses:
-- john@flippi.ai
-- tarahusband@gmail.com
+Admin access is restricted to authorized emails:
 - teamflippi@gmail.com
 - tara@edgy.co
-- john@husband.llc
 
 ### How to Access
 
