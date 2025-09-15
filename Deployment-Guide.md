@@ -29,8 +29,29 @@ git push origin develop
 ```
 
 ## Workflow Files
-- `.github/workflows/deploy-develop.yml` → Blue
+- `.github/workflows/deploy-develop.yml` → Blue (main app only)
+- `.github/workflows/deploy-develop-with-growth.yml` → Blue (main app + growth service)
 - `.github/workflows/deploy-staging.yml` → Green
 - `.github/workflows/deploy-production.yml` → Production
 
-[[GitHub-Actions-Details]]
+## Growth Service Deployment
+The Growth Marketing Site requires additional deployment steps:
+
+1. **Automatic Deployment** (via GitHub Actions)
+   - Push to `develop` branch
+   - `deploy-develop-with-growth.yml` workflow runs
+   - Deploys both main app and growth service
+
+2. **Manual Deployment** (if needed)
+   ```bash
+   # On server
+   cd /var/www/blue.flippi.ai
+   ./scripts/deploy-growth-service.sh
+   ```
+
+3. **Verify Deployment**
+   - Main app: https://blue.flippi.ai
+   - Marketing site: https://blue.flippi.ai/story
+   - Growth API: https://blue.flippi.ai/api/growth/status
+
+[[GitHub-Actions-Details]] | [[Growth-Marketing-Site]]
