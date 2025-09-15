@@ -14,6 +14,8 @@
 - [[Admin Dashboard]]
 - [[Working-with-Claude]]
 - [[Cursor-Setup]]
+- [[How-to-Start-New-Cursor-Session]] 🆕
+- [[Efficient-AI-Prompts-Guide]] 🆕
 - [[PlayClone]]
 - [[Ralph]]
 - [[Feedback Viewer]]
@@ -31,6 +33,9 @@
 - [[Small-Chunk-Workflow]]
 - [[Architecture]]
 - [[API-Documentation]]
+- [[File-Structure]] 🆕
+- [[Nginx-Workflow-Conflicts]] 🆕
+- [[Complete-File-Inventory]] 🆕
 
 **🔍 Troubleshooting**
 - [[Troubleshooting]]
